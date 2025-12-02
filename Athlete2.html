@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero With Options</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center; /* Centers all inline text */
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background-image: url("Serena2.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            text-shadow: 0 0 15px black;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .fixed-next-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #00ff66;
+            color: black;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 10px;
+            text-decoration: none;
+            box-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+            transition: 0.3s ease;
+        }
+
+        .fixed-next-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #00ff66, 0 0 40px #00ff66;
+        }
+
+        .text-box-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            padding: 40px;
+            flex-wrap: wrap; 
+            width: 100%;
+        }
+
+        .text-box {
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Serena Williams</h1> 
+    </div>
+
+    <!-- TEXT BOXES -->
+    <div class="text-box-container">
+        <div class="text-box">
+            <p>Serena Williams single handedly increased viewership for the US Open, each year that she participated, by a staggering number. People view this as an undeniable sense of progress, and while that is true, Williams is the exception, not the standard. If we really want to see change in the support for women’s sports, increased coverage is a must.</p>
+        </div>
+
+        <div class="text-box">
+            <p>
+                73 single titles <br>
+                858 wins / 156 losses <br>
+                23 Grand Slam titles <br>
+                4 Olympic medals
+            </p>
+        </div>
+    </div>
+
+    <a href="Athlete3.html" class="fixed-next-btn">NEXT</a>
+
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Diagram</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e0e0e0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .diagram-container {
+            position: relative;
+            width: 500px;
+            height: 500px;
+            margin: 0 auto;
+        }
+ .circle center-circle {
+            width: 150px;
+            height: 150px;
+            background: white;
+            border-radius: 90%;
+            border: 3px solid #777;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            position: absolute;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .circle {
+            width: 150px;
+            height: 150px;
+            background: white;
+            border-radius: 50%;
+            border: 3px solid #777;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            position: absolute;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Center Circle */
+        .center-circle {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Branching Circles */
+        .circle-top {
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .circle-left {
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+        }
+
+        .circle-right {
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+        }
+
+        .circle-bottom {
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Text box under figure */
+        .bottom-input {
+            width: 500px;
+            margin: 40px auto 0;
+            padding: 15px;
+            font-size: 16px;
+            border: 2px solid #777;
+            border-radius: 8px;
+        }
+        .center-circle {
+    font-size: 22px;   /* bigger text */
+    font-weight: bold; /* makes it bold */
+}
+/* SECOND FIGURE STYLES */
+.diagram-container-2 {
+    position: relative;
+    width: 500px;
+    height: 420px;
+    margin: 60px auto;
+}
+
+.circle-2 {
+    width: 140px;
+    height: 140px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 12px;
+    position: absolute;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Center circle */
+.center-2 {
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.center-2 {
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 22px;   /* make text bigger */
+    font-weight: bold; /* make text bold */
+}
+
+
+/* Circles touching the center circle diagonally */
+.bottom-left-2 {
+    top: 48%;  /* moves closer vertically */
+    left: 30%; /* shifts horizontally */
+    transform: translate(-50%, -50%);
+}
+
+.bottom-right-2 {
+    top: 48%;   /* same vertical as left circle */
+    left: 70%;  /* horizontal mirror */
+    transform: translate(-50%, -50%);
+}
+.fixed-next-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #00ff66;
+    color: black;
+    padding: 15px 40px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+    transition: 0.3s ease;
+}
+
+.fixed-next-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00ff66, 0 0 40px #00ff66;
+}
+
+
+    </style>
+</head>
+ <h1>Effects</h1>
+
+<body>
+
+
+    <div class="diagram-container">
+
+        <div class="circle center-circle">
+Positive Impact of Sport        </div>
+
+        <div class="circle circle-left">
+Personal Responsibilities: <br>
+time management, accountability,         </div>
+
+        <div class="circle circle-right">
+Social Skills: <br>   
+teammwork, communication, working with authoritative figures (coaches)     </div>
+
+        <div class="circle circle-bottom">
+            Physical Benefits: <br> balance, flexibility, strength
+        </div>   
+
+    </div>
+
+
+Research has shown that an increase in coverage of women's sports directly relates to an increase in young girl's participation in extracurricular sports. The countless benefits of being involved in sport support why this is important. <br>
+
+<div class="diagram-container-2">
+
+    <div class="circle-2 center-2">
+       Negetive Effects of Coverage
+    </div>
+
+    <div class="circle-2 bottom-left-2">
+        Body Image
+    </div>
+
+    <div class="circle-2 bottom-right-2">
+        Self Esteem
+    </div>
+    <br>
+     <br>
+      <br>
+       <br>
+        <br>
+         <br>
+          <br>
+           <br>
+            <br>
+             <br>
+              <br>
+               <br>
+                <br>
+                 <br>
+                  <br>
+                   <br>
+                    <br>
+The way female atheletes are portrayed in media is very important. If the audience is only being shown one very specific type of female athlete, than viewers, especially young girls will start to believe that only woman that look or behave in that certain way are worthy or capable of being advertised. Furthermore, if their own body strays from that example that can detrimentally affect their self esteem and body image, instilling the idea within them that they need to change in order fit in or to be successful. 
+    
+
+</div>
+<a href="index2(options).html" class="fixed-next-btn">Main Menu</a>
+</body>
+</html>

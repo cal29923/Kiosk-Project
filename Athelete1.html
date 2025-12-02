@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero With Options</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background-image: url("simonebiles.jpg");
+            background-size: cover;
+            background-position: center; /* image centered */
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            text-shadow: 0 0 15px black;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        /* EVERY IMAGE CENTERED */
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 90%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        /* TEXT BOX */
+        .text-box {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 20px;
+            width: 60%;
+            margin: 20px auto;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        /* WRAPPER FOR IMAGE & TEXT TOGETHER */
+        .img-text-block {
+            width: 100%;
+            max-width: 900px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        /* NEXT BUTTON */
+        .fixed-next-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #00ff66;
+            color: black;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 10px;
+            text-decoration: none;
+            box-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+            transition: 0.3s ease;
+        }
+
+        .fixed-next-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #00ff66, 0 0 40px #00ff66;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Simone Biles</h1>
+    </div>
+
+    <div class="text-box">
+        Simone Biles, one of the most decorated gymnasts in history, is an inspiration not only because of her accomplishments, but also because of the hard work it took her to achieve them. Biles is a big advocate for mental health in athletes and leads by example, always being vulnerable with the goal of showing others that what they are going through is ok. She is a big advocate for increasing coverage of women’s sports so that young girls will be able to feel like their dreams are achievable if they can see them reflected on their TVs.
+    </div>
+
+    <!-- IMAGE BELOW THE TEXT -->
+    <img src="simoneleap.jpg" alt="Simone Biles Leap">
+
+    <!-- SECOND BLOCK: IMAGE + TEXT -->
+    <div class="img-text-block">
+        <div class="text-box">
+            <h2>Achievements</h2>
+            <p>
+                11 Olympic medals:<br>
+                - 7 gold <br>
+                - 2 silver <br>
+                - 2 bronze <br>
+                30 world championship medals <br>
+                - 23 gold (world record)<br>
+                - 4 silver <br>
+                - 3 bronze
+            </p>
+        </div>
+
+        <img src="simonevault.jpg" alt="Simone Biles Vault">
+    </div>
+
+</body>
+
+<a href="Athlete2.html" class="fixed-next-btn">NEXT</a>
+
+</html>

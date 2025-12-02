@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background-image: url("hero.jpg"); /* Replace with your image file */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-shadow: 2px 2px 10px black;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        /* Glowing Start Button */
+        .start-btn {
+            padding: 15px 35px;
+            background: #00ff66;
+            color: black;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 1.5rem;
+            border-radius: 10px;
+
+            box-shadow: 0 0 10px #00ff66,
+                        0 0 20px #00ff66,
+                        0 0 30px #00ff66;
+            transition: 0.3s;
+        }
+
+        .start-btn:hover {
+            box-shadow: 0 0 20px #00ff66,
+                        0 0 40px #00ff66,
+                        0 0 60px #00ff66;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Everyone Watches Women's Sports</h1>
+        <a href="index2(options).html" class="start-btn">START</a>
+    </div>
+
+</body>
+</html>
